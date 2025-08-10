@@ -8,5 +8,6 @@
 [node name="TileMap" type="TileMap" parent="."]
 tile_set = ExtResource("1_12345")
 format = 2
+layer_0/tile_data = PackedInt32Array(131074, 0, 65537, 327685, 0, 65537, 196616, 0, 65537)
 
 [node name="Player" parent="." instance=ExtResource("2_abcde")]
