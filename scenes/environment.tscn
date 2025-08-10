@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://c1x2y3z4w5v6"]
+
+[ext_resource type="TileSet" uid="uid://b4x5y6z7w8e9" path="res://assets/tileset.tres" id="1_12345"]
+[ext_resource type="PackedScene" uid="uid://dplvj2xko6w3" path="res://scenes/player.tscn" id="2_abcde"]
+
+[node name="Environment" type="Node2D"]
+
+[node name="TileMap" type="TileMap" parent="."]
+tile_set = ExtResource("1_12345")
+format = 2
+
+[node name="Player" parent="." instance=ExtResource("2_abcde")]
